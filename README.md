@@ -1,0 +1,21 @@
+# slides-restructs
+
+HTML/SVG reconstructions of presentation decks, published with GitHub Pages.
+
+## Decks
+
+| Deck | Path | Frames |
+| --- | --- | --- |
+| LemonTel · The AI Ready Enterprise | `lemontel-ai-ready-enterprise/` | 121 |
+
+## Structure
+
+Each deck lives in its own folder:
+
+- `index.html` - deck shell
+- `deck.css` - slide styles
+- `deck.js` - renderer
+- `data.js` - frame data and asset map
+- `assets/` - captured software/chat screens (static images, no people)
+
+To add another deck, copy the folder pattern and register it in the table above and in the root `index.html`.
