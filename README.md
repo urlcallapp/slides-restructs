@@ -8,6 +8,12 @@ HTML/SVG reconstructions of presentation decks, published with GitHub Pages.
 | --- | --- | --- |
 | LemonTel · The AI Ready Enterprise | `lemontel-ai-ready-enterprise/` | 121 |
 
+## Experiments
+
+| Experiment | Path |
+| --- | --- |
+| Three.js playground (floating 3D shapes) | `three-playground/` |
+
 ## Structure
 
 Each deck lives in its own folder:
