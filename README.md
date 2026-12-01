@@ -13,6 +13,7 @@ HTML/SVG reconstructions of presentation decks, published with GitHub Pages.
 | Experiment | Path |
 | --- | --- |
 | Three.js playground (floating 3D shapes) | `three-playground/` |
+| Makeup artist demo (editorial 3D lipstick, fictional content) | `makeup-3d-demo/` |
 
 ## Structure
 
